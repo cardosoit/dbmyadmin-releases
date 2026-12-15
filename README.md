@@ -11,6 +11,8 @@ A fast, safe database admin for PostgreSQL, MySQL, MariaDB, SQL Server, ClickHou
 | Windows | `dbMyAdmin-<version>-win-x64.exe` |
 | Linux | `dbMyAdmin-<version>-linux-amd64.deb` or `.AppImage` |
 
+Each release includes `SHA256SUMS.txt` to verify your download.
+
 This repository only hosts the installers. The source code is not public.
 
 Questions or support: contato@cardosoit.com
